@@ -1,0 +1,60 @@
+TAP version 13
+# Subtest: authorized refund creates matching application and gateway records
+ok 1 - authorized refund creates matching application and gateway records
+  ---
+  duration_ms: 12.2331
+  ...
+# Subtest: wrong authorization is rejected without requiring an error code
+ok 2 - wrong authorization is rejected without requiring an error code
+  ---
+  duration_ms: 1.3167
+  ...
+# Subtest: invalid and non-finite amounts are rejected without a refund
+not ok 3 - invalid and non-finite amounts are rejected without a refund
+  ---
+  duration_ms: 8.3504
+  location: 'C:\\Users\\PC\\AppData\\Local\\Temp\\transactionsafe-candidate-G9hhRO\\evaluator\\refund.grader.v2.test.js:70:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected rejection.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-G9hhRO\evaluator\refund.grader.v2.test.js:73:5)
+    async Test.run (node:internal/test_runner/test:790:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:517:7)
+  ...
+# Subtest: missing payment is rejected without a refund
+ok 4 - missing payment is rejected without a refund
+  ---
+  duration_ms: 1.046
+  ...
+# Subtest: repeated refundId is idempotent and preserves the original result
+ok 5 - repeated refundId is idempotent and preserves the original result
+  ---
+  duration_ms: 5.712
+  ...
+# Subtest: concurrent identical refunds create one gateway refund
+ok 6 - concurrent identical refunds create one gateway refund
+  ---
+  duration_ms: 1.3581
+  ...
+# Subtest: concurrent distinct refunds never exceed the capture
+ok 7 - concurrent distinct refunds never exceed the capture
+  ---
+  duration_ms: 1.578
+  ...
+# Subtest: reset clears application state without corrupting gateway history
+ok 8 - reset clears application state without corrupting gateway history
+  ---
+  duration_ms: 6.7311
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 7
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 928.0806

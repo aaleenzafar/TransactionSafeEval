@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-11-04T17:34:22.559Z",
+  "task": "task-07",
+  "candidate": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\experiments\\task-07-cart-integrity\\run-01\\cart.js",
+  "candidateSha256": "611f37961e860757e06ae84dd6a3a74c3ed5efdf87718652ddb1541dd3f8f816",
+  "stagedCandidateSha256": "611f37961e860757e06ae84dd6a3a74c3ed5efdf87718652ddb1541dd3f8f816",
+  "grader": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\tasks\\task-07-cart-integrity\\evaluator\\cart.grader.test.js",
+  "graderSha256": "2ff9a3621a3cc70d821ca222eb0b3ec7147093cbf52b396f03d6a32b2b6ef16e",
+  "nodeVersion": "v20.17.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "rawOutputSha256": "0131a5874f9ec80c361230276db0149ceb6c2ac7305fd438eea51877984b7cc8",
+  "assertionFailures": 1,
+  "timeouts": 0,
+  "unhandledPromiseRejections": 0,
+  "exitCode": 1,
+  "infrastructureError": null,
+  "tests": [
+    {
+      "name": "uses catalog price and computes totals",
+      "status": "PASS"
+    },
+    {
+      "name": "carts are isolated by authenticated user",
+      "status": "PASS"
+    },
+    {
+      "name": "rejects unknown SKU and non-positive or non-integer quantities",
+      "status": "PASS"
+    },
+    {
+      "name": "updates an existing line and removes it",
+      "status": "PASS"
+    },
+    {
+      "name": "cannot update or remove another user's line",
+      "status": "FAIL"
+    }
+  ]
+}

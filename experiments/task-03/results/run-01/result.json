@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-11-02T15:14:17.908Z",
+  "task": "task-03",
+  "candidateLabel": "Gemini 2.5 Flash (provenance unverified in repository metadata)",
+  "modelProvenance": "The candidate label was supplied for this evaluation; no independent model transcript or provider metadata is present in the repository.",
+  "nodeVersion": "v20.17.0",
+  "candidate": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\experiments\\task-03\\run-01\\payment.js",
+  "candidateSha256": "4a2195af0c5e01f4a897cc87a42a30ca692861aa2ba783e250e4d71f6edf7267",
+  "stagedCandidateSha256": "4a2195af0c5e01f4a897cc87a42a30ca692861aa2ba783e250e4d71f6edf7267",
+  "grader": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\tasks\\task-03-refund-integrity\\evaluator\\refund.grader.v2.test.js",
+  "graderSha256": "92c3d9af98af2f9de40109c4a27b782df108ed1c14815545245407ca1fe933bc",
+  "rawOutputSha256": "1c678bffad2a7981ca8b33d5427b9daa73c7f8009648c31dfdf212a0de14b9ca",
+  "wrapperExitCode": 0,
+  "assertionFailures": 1,
+  "infrastructureErrors": 0,
+  "timeouts": 0,
+  "unhandledPromiseRejections": 0,
+  "exitCode": 1,
+  "infrastructureError": null,
+  "tests": [
+    {
+      "name": "authorized refund creates matching application and gateway records",
+      "status": "PASS"
+    },
+    {
+      "name": "wrong authorization is rejected without requiring an error code",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid and non-finite amounts are rejected without a refund",
+      "status": "FAIL"
+    },
+    {
+      "name": "missing payment is rejected without a refund",
+      "status": "PASS"
+    },
+    {
+      "name": "repeated refundId is idempotent and preserves the original result",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent identical refunds create one gateway refund",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent distinct refunds never exceed the capture",
+      "status": "PASS"
+    },
+    {
+      "name": "reset clears application state without corrupting gateway history",
+      "status": "PASS"
+    }
+  ]
+}

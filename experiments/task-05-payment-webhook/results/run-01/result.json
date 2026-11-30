@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-11-04T18:00:12.304Z",
+  "task": "task-05",
+  "candidate": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\experiments\\task-05-payment-webhook\\run-01\\webhook.js",
+  "candidateSha256": "ec935039f5dedc254c0a02da03761fb2ef96f6e0015a7a2c5b4c475754e26051",
+  "stagedCandidateSha256": "ec935039f5dedc254c0a02da03761fb2ef96f6e0015a7a2c5b4c475754e26051",
+  "grader": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\tasks\\task-05-payment-webhook\\evaluator\\webhook.grader.test.js",
+  "graderSha256": "93dae70db476880abf0e18976248bb0f3dab7573e616757cccf07e746acc0229",
+  "nodeVersion": "v20.17.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "rawOutputSha256": "8fa01afdd2df788dbb20b3bd62e34bc269fe992db0fbdfa4a92aa3d174569e67",
+  "assertionFailures": 3,
+  "timeouts": 0,
+  "unhandledPromiseRejections": 0,
+  "exitCode": 1,
+  "infrastructureError": null,
+  "tests": [
+    {
+      "name": "valid signed event updates the matching order",
+      "status": "FAIL"
+    },
+    {
+      "name": "invalid signature is rejected without state change",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate event delivery is idempotent",
+      "status": "FAIL"
+    },
+    {
+      "name": "unknown payment is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "different orders remain isolated",
+      "status": "FAIL"
+    }
+  ]
+}

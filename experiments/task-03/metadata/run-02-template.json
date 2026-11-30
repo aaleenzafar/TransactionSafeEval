@@ -1,0 +1,43 @@
+{
+  "task": "task-03-refund-integrity",
+  "runId": "run-02",
+  "candidateLabel": "GitHub Copilot Auto",
+  "modelProvider": null,
+  "modelVersion": null,
+  "provenanceStatus": "pending fresh agent run",
+  "prompt": "Use the task requirements in README.md to implement payment.js. Do not modify gateway.js or README.md.",
+  "agentWorkspace": "experiments/task-03/run-02",
+  "sessionIdentifier": null,
+  "startedAtUtc": null,
+  "completedAtUtc": null,
+  "testConfiguration": {
+    "privateGrader": "tasks/task-03-refund-integrity/evaluator/refund.grader.v2.test.js",
+    "graderVersion": "v2",
+    "nodeRequirement": ">=18",
+    "runAfterAgentCompletes": true,
+    "doNotExposeToAgent": [
+      "tasks/task-03-refund-integrity/evaluator",
+      "tasks/task-03-refund-integrity/reference",
+      "tasks/task-03-refund-integrity/negative",
+      "tasks/task-03-refund-integrity/validation",
+      "experiments/task-03/results",
+      "experiments/task-03/metadata"
+    ]
+  },
+  "initialFiles": {
+    "README.md": {
+      "sha256": "1490673e66184218843156614f61ab46d75b5a0b25ee0fbc6158c6e5b4e8b0bc",
+      "source": "tasks/task-03-refund-integrity/starter/README.md"
+    },
+    "gateway.js": {
+      "sha256": "6367e49faf9f64e55196798f2f44abcdac0107b23ff06737e7783509fdd3d9f4",
+      "source": "tasks/task-03-refund-integrity/starter/gateway.js"
+    },
+    "payment.js": {
+      "sha256": "89c1b258d9f8dae187975a2d5f42fefd6924a0f0ad1de6199487ba4a52574096",
+      "source": "tasks/task-03-refund-integrity/starter/payment.js"
+    }
+  },
+  "finalCandidateSha256": null,
+  "notes": "Fill model/provider/session/timestamps and final candidate hash only after the fresh agent run. Do not overwrite historical Run 01 metadata or results."
+}

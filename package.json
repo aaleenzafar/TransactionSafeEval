@@ -1,0 +1,16 @@
+{
+  "name": "transactionsafe-eval",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Research benchmark for payment and refund coding-agent tasks",
+  "scripts": {
+    "test": "node --test payment.test.js",
+    "validate": "node scripts/validate.js",
+    "benchmark": "node scripts/benchmark.js",
+    "grade:candidate": "node scripts/grade-candidate.js",
+    "package": "node scripts/package-submission.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

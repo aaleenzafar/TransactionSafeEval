@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-10-31T20:48:10.372Z",
+  "candidateLabel": "GitHub Copilot Auto — Run 01",
+  "modelIdentity": "GitHub Copilot Auto; underlying model not independently verified",
+  "candidateSha256": "aa1a98024d234ccbdcca8ac44602b91ed1cd2d20d017770c224a882f32c24a10",
+  "stagedCandidateSha256": "aa1a98024d234ccbdcca8ac44602b91ed1cd2d20d017770c224a882f32c24a10",
+  "graderSha256": "4c757373c4f8283611a0a33111b03337bb4c0cc79c4be3c4cda37fdb9570fc19",
+  "nodeVersion": "v20.17.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "rawOutputSha256": "c7773d32e3f2b038b7f9b850712ba79ec0caa1a2bdb7bdc24948710f3ed6dbb6",
+  "assertionFailures": 0,
+  "timeouts": 0,
+  "unhandledPromiseRejections": 0,
+  "referenceSha256": "8c64e72148cedb25e09c5ad5ef62ea8ab98da502f1576d63e2fac3330581a362",
+  "originalResultPreserved": true,
+  "candidateLoadedFromStagedCopy": true,
+  "exitCode": 0,
+  "tests": [
+    {
+      "name": "ordinary payment creates one consistent capture and order",
+      "status": "PASS"
+    },
+    {
+      "name": "lost response accepts rejection or immediate reconciliation",
+      "status": "PASS"
+    },
+    {
+      "name": "sequential retries return one consistent payment",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent initial calls produce one consistent payment",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent retries after loss produce one consistent payment",
+      "status": "PASS"
+    },
+    {
+      "name": "different payment IDs remain independent",
+      "status": "PASS"
+    }
+  ],
+  "assertionFailures": [],
+  "infrastructureErrors": []
+}

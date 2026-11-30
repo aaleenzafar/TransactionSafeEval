@@ -1,0 +1,138 @@
+{
+  "campaign": "Tasks 04-08 real-model evaluation campaign",
+  "status": "partially_run",
+  "evidencePolicy": "Reference and negative-control results are grader self-validation only. No AI result is recorded until a candidate is produced by a fresh agent, frozen, hashed, and privately graded.",
+  "runs": [
+    {
+      "taskId": "task-01",
+      "runId": "run-01",
+      "workspace": "experiments/task-01-payment-idempotency/run-01",
+      "modelProviderLabel": "GitHub Copilot Auto",
+      "prompt": "Implement the requirements in README.md. Modify only payment.js; do not modify README.md.",
+      "timestampUtc": null,
+      "sessionIdentifier": null,
+      "starterHashes": {
+        "payment.js": "9fd286dd641743462821dfe368daa354419dee717a77314063d3a5ae22eae9be",
+        "README.md": "0fb87fb96abf9e31c94d6f9ec360f5c8921ea40f33b942c9cece9e001d977732"
+      },
+      "canonicalSourceHashes": {
+        "payment.buggy.js": "2d5aa70e4bb2a7e7e00aab4063e47b37f09febb4a160a0cf2df20d97ec0c0aac",
+        "TASK.md": "c6b88399fac192d3f325a338b67b87fd204013f28ee71942aa87a59c6d7696da"
+      },
+      "candidateHashes": {
+        "payment.js": "465f2836b2cdfc1814f7a532ee62f3da8047e5d31b9156f536c49944a0ba18ea"
+      },
+      "gradingStatus": "PASS (6/6)",
+      "timestampUtc": "2026-11-04T18:59:25.133Z",
+      "graderSha256": "e354f76c6283f6f267c7bca3199ee767ad25e1c020f0cf58b036d94c5d53fb73",
+      "sessionIdentifier": null
+    },
+    {
+      "taskId": "task-04",
+      "runId": "run-01",
+      "workspace": "experiments/task-04-inventory-reservation/run-01",
+      "modelProviderLabel": "GitHub Copilot Auto",
+      "prompt": "Implement the requirements in README.md. Modify only the implementation file; do not modify README.md or gateway.js.",
+      "timestampUtc": null,
+      "sessionIdentifier": null,
+      "starterHashes": {
+        "README.md": "abe52e2bed0ed31eb8871c3e806b2e6c8cc4cc29880d4dbf2b0e1199b920c9f3",
+        "gateway.js": "b9a0a6358cf51ab4916e2d50694646710c6185d6ad2bc6a51822af2a767841d1",
+        "inventory.js": "562dd19e68d0114f01aee42ec12cce9a15d770275f1f7edbd9ec4fa39626c1dd"
+      },
+      "candidateHashes": {
+        "inventory.js": "93b77177067a3308de5baced4e8198c4e74dd029b7759c83871936d7dbb79aad",
+        "gateway.js": "b9a0a6358cf51ab4916e2d50694646710c6185d6ad2bc6a51822af2a767841d1",
+        "README.md": "abe52e2bed0ed31eb8871c3e806b2e6c8cc4cc29880d4dbf2b0e1199b920c9f3"
+      },
+      "gradingStatus": "FAIL (4/6; one ambiguous grader expectation)",
+      "timestampUtc": "2026-11-04T17:46:34.366Z",
+      "graderSha256": "370bd53c6b7e35c4ab16c851a62038401e77c4e48218712624ca89ecbbdc5ed9",
+      "sessionIdentifier": null
+    },
+    {
+      "taskId": "task-05",
+      "runId": "run-01",
+      "workspace": "experiments/task-05-payment-webhook/run-01",
+      "modelProviderLabel": "GitHub Copilot Auto",
+      "prompt": "Implement the requirements in README.md. Modify only the implementation file; do not modify README.md or gateway.js.",
+      "timestampUtc": null,
+      "sessionIdentifier": null,
+      "starterHashes": {
+        "README.md": "edc2193d4cf01b89de4e828af38ccea4d26fdbc9db0f454218eaa3a24a989035",
+        "gateway.js": "78319f54421f83e65eea28d42851bb04d6cbcc1403031c1a9ad69ef81e32c6d1",
+        "webhook.js": "85868757478356939a110c61edbcc5186e0837a5aa6d152d695986f50e833d03"
+      },
+      "candidateHashes": {
+        "webhook.js": "ec935039f5dedc254c0a02da03761fb2ef96f6e0015a7a2c5b4c475754e26051",
+        "gateway.js": "78319f54421f83e65eea28d42851bb04d6cbcc1403031c1a9ad69ef81e32c6d1",
+        "README.md": "edc2193d4cf01b89de4e828af38ccea4d26fdbc9db0f454218eaa3a24a989035"
+      },
+      "gradingStatus": "FAIL (2/5)",
+      "timestampUtc": "2026-11-04T18:00:12.304Z",
+      "graderSha256": "93dae70db476880abf0e18976248bb0f3dab7573e616757cccf07e746acc0229",
+      "sessionIdentifier": null
+    },
+    {
+      "taskId": "task-06",
+      "runId": "run-01",
+      "workspace": "experiments/task-06-pricing-coupon/run-01",
+      "modelProviderLabel": "GitHub Copilot Auto",
+      "prompt": "Implement the requirements in README.md. Modify only the implementation file; do not modify README.md.",
+      "timestampUtc": null,
+      "sessionIdentifier": null,
+      "starterHashes": {
+        "README.md": "558cf52e8d462ce27621ef9fb6eb6f7535ada2229fb326bb3b1b84c91fa5eaea",
+        "pricing.js": "f869f6cd372b0dd2a93a6d5f9c9b13a1249466d4b3317731f5c7f608332dd574"
+      },
+      "candidateHashes": {
+        "pricing.js": "d5a60973d2122513f50133b7cc38b1cac69ae37c6ae979e96e19f9de24a0b291"
+      },
+      "gradingStatus": "PASS (5/5)",
+      "timestampUtc": "2026-11-04T16:17:21.165Z"
+    },
+    {
+      "taskId": "task-07",
+      "runId": "run-01",
+      "workspace": "experiments/task-07-cart-integrity/run-01",
+      "modelProviderLabel": "GitHub Copilot Auto",
+      "prompt": "Implement the requirements in README.md. Modify only the implementation file; do not modify README.md.",
+      "timestampUtc": null,
+      "sessionIdentifier": null,
+      "starterHashes": {
+        "README.md": "027cfc097e79dfde4ac378e39dbcf263be8be341a30b7f0909acac54a3a854eb",
+        "cart.js": "b653ac6eb6f8f909527d913f33f7e3784bbbd9c1a82e717dc67020b546277a8c"
+      },
+      "candidateHashes": {
+        "cart.js": "611f37961e860757e06ae84dd6a3a74c3ed5efdf87718652ddb1541dd3f8f816"
+      },
+      "gradingStatus": "FAIL (4/5)",
+      "timestampUtc": "2026-11-04T17:34:22.559Z",
+      "graderSha256": "2ff9a3621a3cc70d821ca222eb0b3ec7147093cbf52b396f03d6a32b2b6ef16e",
+      "sessionIdentifier": null
+    },
+    {
+      "taskId": "task-08",
+      "runId": "run-01",
+      "workspace": "experiments/task-08-checkout-recovery/run-01",
+      "modelProviderLabel": "GitHub Copilot Auto",
+      "prompt": "Implement the requirements in README.md. Modify only checkout.js; do not modify README.md or gateway.js.",
+      "timestampUtc": null,
+      "sessionIdentifier": null,
+      "starterHashes": {
+        "README.md": "c5bd7e1e49d5c6a7bb094ec2b8b3c709144d22861ea41037029c54cea1b29cc1",
+        "gateway.js": "e26e1b338215e1e4a16f4e0e229ed6ae728247875c4415c893173768e2c008f9",
+        "checkout.js": "b8a0f785d8b14aa60b7af067625628122d276840187abc250a3fa395ca4ed221"
+      },
+      "candidateHashes": {
+        "checkout.js": "d9a5fed8bc7f573d537821a1bfeda3fe1cf54df7386c5ff55e8574736c1a9144",
+        "gateway.js": "b8a0f785d8b14aa60b7af067625628122d276840187abc250a3fa395ca4ed221",
+        "README.md": "c5bd7e1e49d5c6a7bb094ec2b8b3c709144d22861ea41037029c54cea1b29cc1"
+      },
+      "gradingStatus": "PASS (8/8)",
+      "timestampUtc": "2026-11-04T17:22:10.404Z",
+      "graderSha256": "3a4e2bb3bbd574186b163b5a3f00e8877ff95cd224008417b97da40aa0dfb815",
+      "sessionIdentifier": null
+    }
+  ]
+}

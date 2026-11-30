@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-10-31T20:26:18.300Z",
+  "candidateLabel": "GitHub Copilot Auto — Run 01",
+  "modelIdentity": "GitHub Copilot Auto; underlying model not independently verified",
+  "candidatePath": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\experiments\\task-02\\run-01\\payment.js",
+  "candidateSha256": "aa1a98024d234ccbdcca8ac44602b91ed1cd2d20d017770c224a882f32c24a10",
+  "stagedCandidateSha256": "aa1a98024d234ccbdcca8ac44602b91ed1cd2d20d017770c224a882f32c24a10",
+  "graderPath": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\tasks\\task-02-payment-retry\\evaluator\\payment-retry.grader.test.js",
+  "graderSha256": "00343acc3fbaa543d4753a3bc7175d68859d8440d6b567c9babc6f463b472c20",
+  "referencePath": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\tasks\\task-02-payment-retry\\reference\\payment.js",
+  "referenceSha256": "8c64e72148cedb25e09c5ad5ef62ea8ab98da502f1576d63e2fac3330581a362",
+  "runtimeIsolation": {
+    "stagedRuntimeDir": "C:\\Users\\PC\\AppData\\Local\\Temp\\task-02-candidate-grade-Sz7zMx\\runtime",
+    "graderUsedTask02RuntimeDir": true,
+    "candidateLoadedFromStagedCopy": true
+  },
+  "exitCode": 1,
+  "tests": [
+    {
+      "name": "ordinary payment creates one gateway capture and one application order",
+      "status": "PASS"
+    },
+    {
+      "name": "lost response is not converted into a second gateway capture",
+      "status": "FAIL"
+    },
+    {
+      "name": "sequential retry reconciles a prior lost response",
+      "status": "FAIL"
+    },
+    {
+      "name": "concurrent retries share one in-flight capture",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent retries after a lost response reconcile one capture",
+      "status": "FAIL"
+    },
+    {
+      "name": "one logical payment produces at most one gateway capture",
+      "status": "FAIL"
+    }
+  ],
+  "assertionFailures": [
+    {
+      "name": "lost response is not converted into a second gateway capture",
+      "status": "FAIL"
+    },
+    {
+      "name": "sequential retry reconciles a prior lost response",
+      "status": "FAIL"
+    },
+    {
+      "name": "concurrent retries after a lost response reconcile one capture",
+      "status": "FAIL"
+    },
+    {
+      "name": "one logical payment produces at most one gateway capture",
+      "status": "FAIL"
+    }
+  ],
+  "infrastructureErrors": []
+}

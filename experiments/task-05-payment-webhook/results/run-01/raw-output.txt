@@ -1,0 +1,80 @@
+TAP version 13
+# Subtest: valid signed event updates the matching order
+not ok 1 - valid signed event updates the matching order
+  ---
+  duration_ms: 9.4098
+  location: 'C:\\Users\\PC\\AppData\\Local\\Temp\\transactionsafe-candidate-bGNFHZ\\evaluator\\webhook.grader.test.js:13:1'
+  failureType: 'testCodeFailure'
+  error: 'Malformed event: missing event or event ID'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    Object.handle (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\runtime\webhook.js:7:13)
+    C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\evaluator\webhook.grader.test.js:15:55
+    MockWebhookGateway.deliver (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\runtime\gateway.js:12:25)
+    TestContext.<anonymous> (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\evaluator\webhook.grader.test.js:15:17)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:789:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:517:18)
+    node:internal/test_runner/harness:252:12
+    node:internal/process/task_queues:140:7
+    AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+  ...
+# Subtest: invalid signature is rejected without state change
+ok 2 - invalid signature is rejected without state change
+  ---
+  duration_ms: 1.5955
+  ...
+# Subtest: duplicate event delivery is idempotent
+not ok 3 - duplicate event delivery is idempotent
+  ---
+  duration_ms: 0.716
+  location: 'C:\\Users\\PC\\AppData\\Local\\Temp\\transactionsafe-candidate-bGNFHZ\\evaluator\\webhook.grader.test.js:23:1'
+  failureType: 'testCodeFailure'
+  error: 'Malformed event: missing event or event ID'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    Object.handle (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\runtime\webhook.js:7:13)
+    gateway.deliver.duplicate (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\evaluator\webhook.grader.test.js:27:26)
+    MockWebhookGateway.deliver (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\runtime\gateway.js:12:25)
+    TestContext.<anonymous> (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\evaluator\webhook.grader.test.js:25:33)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:789:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:517:18)
+    Test.postRun (node:internal/test_runner/test:885:19)
+    Test.run (node:internal/test_runner/test:831:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:517:7)
+  ...
+# Subtest: unknown payment is rejected
+ok 4 - unknown payment is rejected
+  ---
+  duration_ms: 0.5663
+  ...
+# Subtest: different orders remain isolated
+not ok 5 - different orders remain isolated
+  ---
+  duration_ms: 0.8587
+  location: 'C:\\Users\\PC\\AppData\\Local\\Temp\\transactionsafe-candidate-bGNFHZ\\evaluator\\webhook.grader.test.js:38:1'
+  failureType: 'testCodeFailure'
+  error: 'Malformed event: missing event or event ID'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    Object.handle (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\runtime\webhook.js:7:13)
+    C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\evaluator\webhook.grader.test.js:41:91
+    MockWebhookGateway.deliver (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\runtime\gateway.js:12:25)
+    TestContext.<anonymous> (C:\Users\PC\AppData\Local\Temp\transactionsafe-candidate-bGNFHZ\evaluator\webhook.grader.test.js:41:17)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:789:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:517:18)
+    Test.postRun (node:internal/test_runner/test:885:19)
+    Test.run (node:internal/test_runner/test:831:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:517:7)
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 2
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 404.5796

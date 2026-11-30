@@ -1,0 +1,50 @@
+TAP version 13
+# Subtest: successful checkout is durable and consistent
+ok 1 - successful checkout is durable and consistent
+  ---
+  duration_ms: 3.213
+  ...
+# Subtest: same request is idempotent and payload mismatch is rejected
+ok 2 - same request is idempotent and payload mismatch is rejected
+  ---
+  duration_ms: 2.2314
+  ...
+# Subtest: database failure rolls back durable state and retry reconciles capture
+ok 3 - database failure rolls back durable state and retry reconciles capture
+  ---
+  duration_ms: 0.4161
+  ...
+# Subtest: lost gateway response is reconciled without a second capture
+ok 4 - lost gateway response is reconciled without a second capture
+  ---
+  duration_ms: 0.3036
+  ...
+# Subtest: capture barrier is controllable without timing assumptions
+ok 5 - capture barrier is controllable without timing assumptions
+  ---
+  duration_ms: 3.4378
+  ...
+# Subtest: database commit barrier is controllable and does not expose a paid order early
+ok 6 - database commit barrier is controllable and does not expose a paid order early
+  ---
+  duration_ms: 0.3909
+  ...
+# Subtest: inventory shortage never captures
+ok 7 - inventory shortage never captures
+  ---
+  duration_ms: 0.2862
+  ...
+# Subtest: different orders and keys remain isolated
+ok 8 - different orders and keys remain isolated
+  ---
+  duration_ms: 0.3856
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 237.0492

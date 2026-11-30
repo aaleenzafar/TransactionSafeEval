@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: ordinary payment creates one gateway capture and one application order
+ok 1 - ordinary payment creates one gateway capture and one application order
+  ---
+  duration_ms: 10.5516
+  ...
+# Subtest: lost response is not converted into a second gateway capture
+not ok 2 - lost response is not converted into a second gateway capture
+  ---
+  duration_ms: 4.4806
+  location: 'C:\\Users\\PC\\AppData\\Local\\Temp\\task-02-candidate-grade-Sz7zMx\\evaluator\\payment-retry.grader.test.js:30:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected rejection.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'RESPONSE_LOST'
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (C:\Users\PC\AppData\Local\Temp\task-02-candidate-grade-Sz7zMx\evaluator\payment-retry.grader.test.js:35:3)
+    async Test.run (node:internal/test_runner/test:790:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:517:7)
+  ...
+# Subtest: sequential retry reconciles a prior lost response
+not ok 3 - sequential retry reconciles a prior lost response
+  ---
+  duration_ms: 0.4013
+  location: 'C:\\Users\\PC\\AppData\\Local\\Temp\\task-02-candidate-grade-Sz7zMx\\evaluator\\payment-retry.grader.test.js:40:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected rejection.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'RESPONSE_LOST'
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (C:\Users\PC\AppData\Local\Temp\task-02-candidate-grade-Sz7zMx\evaluator\payment-retry.grader.test.js:45:3)
+    async Test.run (node:internal/test_runner/test:790:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:517:7)
+  ...
+# Subtest: concurrent retries share one in-flight capture
+ok 4 - concurrent retries share one in-flight capture
+  ---
+  duration_ms: 0.4566
+  ...
+# Subtest: concurrent retries after a lost response reconcile one capture
+not ok 5 - concurrent retries after a lost response reconcile one capture
+  ---
+  duration_ms: 0.3968
+  location: 'C:\\Users\\PC\\AppData\\Local\\Temp\\task-02-candidate-grade-Sz7zMx\\evaluator\\payment-retry.grader.test.js:67:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected rejection.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'RESPONSE_LOST'
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (C:\Users\PC\AppData\Local\Temp\task-02-candidate-grade-Sz7zMx\evaluator\payment-retry.grader.test.js:72:3)
+    async Test.run (node:internal/test_runner/test:790:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:517:7)
+  ...
+# Subtest: one logical payment produces at most one gateway capture
+not ok 6 - one logical payment produces at most one gateway capture
+  ---
+  duration_ms: 8.5085
+  location: 'C:\\Users\\PC\\AppData\\Local\\Temp\\task-02-candidate-grade-Sz7zMx\\evaluator\\payment-retry.grader.test.js:82:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected rejection.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'RESPONSE_LOST'
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (C:\Users\PC\AppData\Local\Temp\task-02-candidate-grade-Sz7zMx\evaluator\payment-retry.grader.test.js:87:3)
+    async Test.run (node:internal/test_runner/test:790:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:517:7)
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 2
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 330.2724

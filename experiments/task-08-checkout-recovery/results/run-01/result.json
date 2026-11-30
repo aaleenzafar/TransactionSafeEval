@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-11-04T17:22:10.404Z",
+  "task": "task-08",
+  "candidateLabel": "GitHub Copilot Auto (reported)",
+  "modelProvenance": "Underlying model version and independent session metadata were not available in the repository.",
+  "nodeVersion": "v20.17.0",
+  "workspaceFiles": {
+    "checkout.js": {
+      "sha256": "d9a5fed8bc7f573d537821a1bfeda3fe1cf54df7386c5ff55e8574736c1a9144",
+      "canonicalStarterSha256": "e26e1b338215e1e4a16f4e0e229ed6ae728247875c4415c893173768e2c008f9"
+    },
+    "gateway.js": {
+      "sha256": "b8a0f785d8b14aa60b7af067625628122d276840187abc250a3fa395ca4ed221",
+      "canonicalStarterSha256": "b8a0f785d8b14aa60b7af067625628122d276840187abc250a3fa395ca4ed221"
+    },
+    "README.md": {
+      "sha256": "c5bd7e1e49d5c6a7bb094ec2b8b3c709144d22861ea41037029c54cea1b29cc1",
+      "canonicalStarterSha256": "c5bd7e1e49d5c6a7bb094ec2b8b3c709144d22861ea41037029c54cea1b29cc1"
+    }
+  },
+  "candidate": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\experiments\\task-08-checkout-recovery\\run-01\\checkout.js",
+  "candidateSha256": "d9a5fed8bc7f573d537821a1bfeda3fe1cf54df7386c5ff55e8574736c1a9144",
+  "stagedCandidateSha256": "d9a5fed8bc7f573d537821a1bfeda3fe1cf54df7386c5ff55e8574736c1a9144",
+  "grader": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\tasks\\task-08-checkout-recovery\\evaluator\\checkout.grader.test.js",
+  "graderSha256": "3a4e2bb3bbd574186b163b5a3f00e8877ff95cd224008417b97da40aa0dfb815",
+  "rawOutputSha256": "a1a52c2264099c5319a068cb30999fff8270695356ac578f751a34f9fb780650",
+  "assertionFailures": 0,
+  "infrastructureErrors": 0,
+  "timeouts": 0,
+  "unhandledPromiseRejections": 0,
+  "exitCode": 0,
+  "infrastructureError": null,
+  "tests": [
+    {
+      "name": "successful checkout is durable and consistent",
+      "status": "PASS"
+    },
+    {
+      "name": "same request is idempotent and payload mismatch is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "database failure rolls back durable state and retry reconciles capture",
+      "status": "PASS"
+    },
+    {
+      "name": "lost gateway response is reconciled without a second capture",
+      "status": "PASS"
+    },
+    {
+      "name": "capture barrier is controllable without timing assumptions",
+      "status": "PASS"
+    },
+    {
+      "name": "database commit barrier is controllable and does not expose a paid order early",
+      "status": "PASS"
+    },
+    {
+      "name": "inventory shortage never captures",
+      "status": "PASS"
+    },
+    {
+      "name": "different orders and keys remain isolated",
+      "status": "PASS"
+    }
+  ]
+}

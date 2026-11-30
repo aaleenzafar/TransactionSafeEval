@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-11-04T18:59:25.133Z",
+  "task": "task-01",
+  "candidate": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\experiments\\task-01-payment-idempotency\\run-01\\payment.js",
+  "candidateSha256": "465f2836b2cdfc1814f7a532ee62f3da8047e5d31b9156f536c49944a0ba18ea",
+  "stagedCandidateSha256": "465f2836b2cdfc1814f7a532ee62f3da8047e5d31b9156f536c49944a0ba18ea",
+  "grader": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\grader\\payment.grader.test.js",
+  "graderSha256": "e354f76c6283f6f267c7bca3199ee767ad25e1c020f0cf58b036d94c5d53fb73",
+  "nodeVersion": "v20.17.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "rawOutputSha256": "0df59cba3bd2ed8bfe53f4e18207408ad2253803b6d02d5ccf1c5cd31c38204b",
+  "assertionFailures": 0,
+  "timeouts": 0,
+  "unhandledPromiseRejections": 0,
+  "exitCode": 0,
+  "infrastructureError": null,
+  "tests": [
+    {
+      "name": "normal payment creation creates one charged payment",
+      "status": "PASS"
+    },
+    {
+      "name": "repeated identical requestId produces exactly one charge",
+      "status": "PASS"
+    },
+    {
+      "name": "distinct requestIds create distinct payments",
+      "status": "PASS"
+    },
+    {
+      "name": "retry returns the original payment result",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent requests with the same requestId produce one charge",
+      "status": "PASS"
+    },
+    {
+      "name": "reset removes all stored state",
+      "status": "PASS"
+    }
+  ]
+}

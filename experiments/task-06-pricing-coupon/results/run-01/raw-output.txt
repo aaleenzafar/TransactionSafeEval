@@ -1,0 +1,35 @@
+TAP version 13
+# Subtest: percent coupon uses integer minor units and exact allocation
+ok 1 - percent coupon uses integer minor units and exact allocation
+  ---
+  duration_ms: 8.4535
+  ...
+# Subtest: largest remainder ties are resolved by input order
+ok 2 - largest remainder ties are resolved by input order
+  ---
+  duration_ms: 0.3464
+  ...
+# Subtest: fixed coupon is capped and line totals reconcile
+ok 3 - fixed coupon is capped and line totals reconcile
+  ---
+  duration_ms: 0.3393
+  ...
+# Subtest: invalid fractional or negative money and coupon values are rejected
+ok 4 - invalid fractional or negative money and coupon values are rejected
+  ---
+  duration_ms: 0.6469
+  ...
+# Subtest: input is not mutated and zero coupon preserves exact lines
+ok 5 - input is not mutated and zero coupon preserves exact lines
+  ---
+  duration_ms: 2.2039
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 320.6118

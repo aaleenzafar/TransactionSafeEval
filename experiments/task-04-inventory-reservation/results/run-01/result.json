@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-11-04T17:46:34.366Z",
+  "task": "task-04",
+  "candidate": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\experiments\\task-04-inventory-reservation\\run-01\\inventory.js",
+  "candidateSha256": "93b77177067a3308de5baced4e8198c4e74dd029b7759c83871936d7dbb79aad",
+  "stagedCandidateSha256": "93b77177067a3308de5baced4e8198c4e74dd029b7759c83871936d7dbb79aad",
+  "grader": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\tasks\\task-04-inventory-reservation\\evaluator\\inventory.grader.test.js",
+  "graderSha256": "370bd53c6b7e35c4ab16c851a62038401e77c4e48218712624ca89ecbbdc5ed9",
+  "nodeVersion": "v20.17.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "rawOutputSha256": "0798b3eefe8d9a6dd925219d40fd1f290afeaa0c3a39d38510a42a61d72c6732",
+  "assertionFailures": 2,
+  "timeouts": 0,
+  "unhandledPromiseRejections": 0,
+  "exitCode": 1,
+  "infrastructureError": null,
+  "tests": [
+    {
+      "name": "valid reservation is consistent",
+      "status": "PASS"
+    },
+    {
+      "name": "unknown account is rejected without reservation",
+      "status": "PASS"
+    },
+    {
+      "name": "repeated reservationId is idempotent",
+      "status": "FAIL"
+    },
+    {
+      "name": "concurrent reservations cannot oversell stock",
+      "status": "PASS"
+    },
+    {
+      "name": "different accounts remain independent when stock permits",
+      "status": "PASS"
+    },
+    {
+      "name": "reset clears application state",
+      "status": "FAIL"
+    }
+  ]
+}

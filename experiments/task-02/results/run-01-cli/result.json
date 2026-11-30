@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-11-02T12:11:15.248Z",
+  "task": "task-02",
+  "candidate": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\experiments\\task-02\\run-01\\payment.js",
+  "candidateSha256": "aa1a98024d234ccbdcca8ac44602b91ed1cd2d20d017770c224a882f32c24a10",
+  "stagedCandidateSha256": "aa1a98024d234ccbdcca8ac44602b91ed1cd2d20d017770c224a882f32c24a10",
+  "grader": "C:\\Users\\PC\\Desktop\\TransactionSafe-Eval\\tasks\\task-02-payment-retry\\evaluator\\payment-retry.grader.v2.test.js",
+  "graderSha256": "4c757373c4f8283611a0a33111b03337bb4c0cc79c4be3c4cda37fdb9570fc19",
+  "exitCode": 0,
+  "infrastructureError": null,
+  "tests": [
+    {
+      "name": "ordinary payment creates one consistent capture and order",
+      "status": "PASS"
+    },
+    {
+      "name": "lost response accepts rejection or immediate reconciliation",
+      "status": "PASS"
+    },
+    {
+      "name": "sequential retries return one consistent payment",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent initial calls produce one consistent payment",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent retries after loss produce one consistent payment",
+      "status": "PASS"
+    },
+    {
+      "name": "different payment IDs remain independent",
+      "status": "PASS"
+    }
+  ]
+}
